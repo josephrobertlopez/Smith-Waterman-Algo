@@ -1,2 +1,13 @@
 # Smith-Waterman-Algo
-Implementation of the Smith Waterman local string alignment algorithm using a gap penalty of 1 in ANSI C
+
+Smith-Waterman local string alignment in ANSI C, gap penalty 1.
+
+> **Status:** Finished, 2018.
+>
+> **Family:** Study
+
+## Build
+
+```bash
+make   # compiles main.c into ./prob2
+```
